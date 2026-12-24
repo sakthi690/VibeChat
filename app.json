@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "VibeChat",
+    "slug": "vibechat",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": {
+      "package": "com.vibechat.app",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.READ_MEDIA_IMAGES"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "நண்பர்களுக்கு Snap மற்றும் புகைப்படங்களைப் பகிர VibeChat-க்கு கேலரி அனுமதி தேவை.",
+          "cameraPermission": "View-Once Snap எடுக்க VibeChat-க்கு கேமரா அனுமதி தேவை."
+        }
+      ]
+    ]
+  }
+}
